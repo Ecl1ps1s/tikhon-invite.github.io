@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview"
   },
-  "homepage": "https://yourusername.github.io/projectname",
+  "homepage": "https://tikhon-invite.github.io",
   "dependencies": {
     "gh-pages": "^6.3.0",
     "react": "^18.3.1",
